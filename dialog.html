@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Torrent — where to?</title>
+<style>
+  body{margin:0;background:#0b1d3a;color:#eef4ff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:20px}
+  h1{font-size:1.05rem;margin:0 0 4px}
+  .file{font-weight:700;font-size:1.1rem;word-break:break-all;margin:8px 0 2px}
+  .host{color:#9db4d6;font-size:.88rem;word-break:break-all}
+  .row{display:flex;gap:10px;margin-top:18px}
+  button{flex:1;padding:13px 10px;font-size:1rem;font-weight:700;border-radius:12px;cursor:pointer}
+  #syno{background:#38e1b0;border:none;color:#06281d}
+  #syno:disabled{opacity:.5;cursor:wait}
+  #local{background:transparent;border:2px solid #38e1b0;color:#38e1b0}
+  #status{margin-top:14px;font-size:.92rem;color:#ffd166;min-height:1.3em}
+  #setup{display:none;margin-top:8px;font-size:.9rem}
+  #setup a{color:#38e1b0}
+</style>
+</head>
+<body>
+  <h1>🧲 Torrent download caught</h1>
+  <div class="file" id="file">…</div>
+  <div class="host" id="host"></div>
+  <div class="row">
+    <button id="syno">Send to Synology</button>
+    <button id="local">Keep local</button>
+  </div>
+  <div id="status"></div>
+  <div id="setup">No Synology login saved yet. <a href="#" id="openOptions">Open Options to enter it</a> — it never leaves this browser.</div>
+<script src="syno.js"></script>
+<script src="dialog.js"></script>
+</body>
+</html>
